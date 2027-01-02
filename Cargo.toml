@@ -5,6 +5,7 @@ members = [
     "crates/goldsrc-api",
     "crates/goldsrc-macros",
     "crates/goldsrc",
+    "crates/goldsrc-sdk-cstrike",
     "examples/test_chat",
     "examples/test_ecs",
     "examples/test_hud",
@@ -17,6 +18,7 @@ default-members = [
     "crates/goldsrc-api",
     "crates/goldsrc-macros",
     "crates/goldsrc",
+    "crates/goldsrc-sdk-cstrike",
 ]
 resolver = "3"
 
@@ -34,6 +36,7 @@ goldsrc = { path = "crates/goldsrc", version = "0.20.0" }
 goldsrc-api = { path = "crates/goldsrc-api", version = "0.20.0" }
 goldsrc-spi = { path = "crates/goldsrc-spi", version = "0.20.0" }
 goldsrc-macros = { path = "crates/goldsrc-macros", version = "0.20.0" }
+goldsrc-sdk-cstrike = { path = "crates/goldsrc-sdk-cstrike", version = "0.20.0" }
 
 wit-bindgen = "0.64.1"
 crossbeam-channel = "0.5"

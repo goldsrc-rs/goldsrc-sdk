@@ -1,0 +1,14 @@
+[package]
+name = "goldsrc-sdk-cstrike"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description = "Counter-Strike 1.6 game domain logic, weapon constants, equipment, and ReGameDLL extensions for GoldSrc.rs"
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["goldsrc", "counter-strike", "cstrike", "hlsdk", "regamedll"]
+categories = ["game-development", "api-bindings"]
+
+[dependencies]
+goldsrc-api = { workspace = true }
